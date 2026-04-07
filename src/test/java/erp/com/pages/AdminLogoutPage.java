@@ -1,0 +1,24 @@
+package erp.com.pages;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+public class AdminLogoutPage {
+	WebDriver driver;
+	public AdminLogoutPage(WebDriver driver)
+	{
+		this.driver=driver;
+		PageFactory.initElements(driver, this);
+	}
+	@FindBy(linkText = "Logout")
+	WebElement ObjLogout;
+	public void ERP_Logout() throws Throwable
+	{
+		this.ObjLogout.click();
+		Thread.sleep(2000);
+	}
+}
+
+
